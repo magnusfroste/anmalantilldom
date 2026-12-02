@@ -13,7 +13,7 @@
 5. **5-minuterssession:** 15 uppgifter, 3 nivåövergångar, "Spela igen".
 6. **Belöning barnet kan berätta om:** en stjärna per byggd kedja; slutrutan "Du byggde hela vägen från brott till laga kraft!".
 7. **Vad barnet lär:** ordningen i rättsprocessen och vilka aktörer som agerar (polis, åklagare, tingsrätt, hovrätt) + varför ett mål inte går direkt från brott till straff.
-8. **Lgr22:** SH.7-9.4.4 "Rättssystemet i Sverige och principer för rättssäkerhet. Möjliga orsaker till och konsekvenser av kriminalitet samt åtgärder för att förebygga brott." (citeras ordagrant från get_curriculum; tilldelas via katalogens update_app).
+8. **Lgr22:** SH.7-9.4.4 ”Rättssystemet i Sverige och principer för rättssäkerhet.” (citerat ordagrant ur get_curriculum 2026-12-02, området Rättigheter och rättsskipning; tilldelas via katalogens update_app).
 9. **Varför det funkar på iPad:** stora brickor (≥ 44 px, i praktiken ~64 px höga rader), inga dragningar, inga menyer; ordningen läras av att varje rätt tryck ger próvet (pil + tal) och fel tryck studsar tillbaka med förklaring utan stjärförlust.
 
 ## KÄLLOR (verkliga, anges i appen)
@@ -44,3 +44,12 @@ Oberoende andragangs-agent (delegate_task) saknas i denna sessionens verktygsupp
 (b) Träffar ett verkligt kunskapskrav? JA – SH.7-9.4.4, 0 rader i admin-katalogen 2026-12-02, rättsprocessen är ett standardprovämne i åk 9.
 (c) Teknisk risk? LÅG – ingen fysik, ingen ljudsynk, ren DOM-logik; svårigheten är layouten på 390 px med 7 steg (mätas i test 3, kompensera med kompaktera rader).
 **Beslut: GO** (en förbättringsrunda krävs ändå enligt test 2/3).
+
+## UTFALL (2026-12-02)
+- `node verify.cjs`: **441 kontroller, 0 fel** – kedjorna jämförda rad för rad mot en handskriven facitlista, ärendena avslöjar aldrig ett steg, rösttäckning 18/18 meningar med mp3-fil, ingen `speechSynthesis` i html/app/rosten.
+- Röst: 18 mp3 (sv-SE-SofieNeural, rate −4 %), `ljud/lines.js` genererad ur appens egna meningar inkl. de ihopsatta ("Bra! " + stegets text). 18/18 filer > 400 byte.
+- Spelat: hela rundan 15 uppgifter med **äkta touch** (`Input.dispatchTouchEvent`) – nivå 1 med ett avsiktligt fel (förklaring, ingen stjärna förlorad, puls efter andra felet), nivå 2 och 3 felfria, slutruta "Du klarade alla nivåer! … 14 av 15 stjärnor", "Spela igen" återställer. Efter HUD-ändringen omspelades nivå 1 (5/5 stjärnor).
+- Fit: 0 px scroll både x och y i 1024×768, 768×1024, 390×844, 1440×900, före och efter Spela. Minsta tryckyta 44 px (inga träffar i mätningen), Kottens hörn tomt i alla fyra storlekarna under spel.
+- Kortbild: `public/kort.png` 1200×900, nivå 2 med två ifyllda steg, 688 distinkta färger (ritad, inte tom).
+- Ändrat efter test: nivåetiketten var en knapp utan handling → `<span role="status">`; Lgr22-citatet rättat till den ordagranna första meningen (den tidigare raden var en omskrivning).
+- Begränsning: ingen bildgranskningsverktyg i denna körning, så kortbilden är verifierad på mått/färger/DOM-läge, inte läst av en bildmodell.

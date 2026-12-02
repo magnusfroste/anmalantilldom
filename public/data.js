@@ -101,7 +101,7 @@
   };
 
   const FRASER = {
-    start: 'Bygg kedjan i rätt ordning: tryck på ett steg i lådan så hamnar det i första tomma rutan. Tryck på en rutan om du vill ta bort steget.',
+    start: 'Bygg kedjan i rätt ordning: tryck på ett steg i lådan så hamnar det i första tomma rutan. Tryck på en fylld ruta om du vill ta bort steget.',
     ratt: 'Bra! Det steget hör hemma där.',
     felPos: 'Det här steget kommer senare. Ta bort det och lägg ett som hör hemma här.',
     fel2: 'Fundera: vad hände precis före det här steget? Jag visar rätt bricka.',

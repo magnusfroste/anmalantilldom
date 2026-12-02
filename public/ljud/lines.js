@@ -1,5 +1,5 @@
 window.__ROST = {
- "Bygg kedjan i rätt ordning: tryck på ett steg i lådan så hamnar det i första tomma rutan. Tryck på en rutan om du vill ta bort steget.": "f05c757b62",
+ "Bygg kedjan i rätt ordning: tryck på ett steg i lådan så hamnar det i första tomma rutan. Tryck på en fylld ruta om du vill ta bort steget.": "6aa34bca90",
  "Bra! Det steget hör hemma där.": "d3b3e30eb6",
  "Det här steget kommer senare. Ta bort det och lägg ett som hör hemma här.": "f3b2eb1a94",
  "Fundera: vad hände precis före det här steget? Jag visar rätt bricka.": "1c688a1c54",
