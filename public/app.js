@@ -18,31 +18,6 @@
   const $ = (s) => document.querySelector(s);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
-  /* ----- Kotten: egen SVG, fem uttryck ----- */
-  function kotte(variant) {
-    const mun = {
-      nyfiken: '<path d="M30 62 q10 8 20 0" fill="none" stroke="#2C2A26" stroke-width="3.5" stroke-linecap="round"/><circle cx="40" cy="65" r="3" fill="#2C2A26"/>',
-      tanke:   '<path d="M31 64 q9 -6 18 0" fill="none" stroke="#2C2A26" stroke-width="3.5" stroke-linecap="round"/>',
-      hejar:   '<path d="M27 60 q13 14 26 0 z" fill="#2C2A26"/><path d="M31 66 q9 5 18 0" fill="#C9453D"/>',
-      firar:   '<path d="M27 58 q13 18 26 0 z" fill="#2C2A26"/><path d="M32 66 q8 6 16 0" fill="#E8B94A"/>',
-      trostar: '<path d="M32 66 q8 -5 16 0" fill="none" stroke="#2C2A26" stroke-width="3.5" stroke-linecap="round"/>'
-    }[variant] || '';
-    const gon = variant === 'tanke'
-      ? '<circle cx="32" cy="44" r="5" fill="#2C2A26"/><path d="M42 40 l10 6 M46 34 l7 4" stroke="#2C2A26" stroke-width="3" stroke-linecap="round"/>'
-      : '<circle cx="33" cy="43" r="6" fill="#fff" stroke="#2C2A26" stroke-width="2"/><circle cx="51" cy="43" r="6" fill="#fff" stroke="#2C2A26" stroke-width="2"/><circle cx="34.5" cy="44" r="2.6" fill="#2C2A26"/><circle cx="52.5" cy="44" r="2.6" fill="#2C2A26"/>';
-    const fllor = variant === 'firar'
-      ? '<path d="M18 14 l4 10 M74 12 l-5 11 M46 6 l0 11" stroke="#E8B94A" stroke-width="3.5" stroke-linecap="round"/>'
-      : '';
-    return '<svg viewBox="0 0 84 92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kotten">' +
-      fllor +
-      '<ellipse cx="42" cy="74" rx="26" ry="16" fill="#8A6B4A"/>' +
-      '<path d="M18 66 h48 v-6 q-24 -14 -48 0 z" fill="#6E5439"/>' +
-      '<circle cx="42" cy="30" r="9" fill="#A98456"/>' +
-      '<path d="M42 16 q10 4 8 12 q-6 -6 -14 -4 z" fill="#6E5439"/>' +
-      gon + mun +
-      '<circle cx="22" cy="52" r="4" fill="#E8B94A" opacity=".55"/><circle cx="62" cy="52" r="4" fill="#E8B94A" opacity=".55"/>' +
-      '</svg>';
-  }
 
   /* ----- scener (ritas i kod, en per nivå) ----- */
   const SCENER = {
@@ -209,7 +184,6 @@
 
   function slutruta() {
     const el2 = document.getElementById('ruta');
-    $('#rutaKotte').innerHTML = kotte('firar');
     $('#rutaText').textContent = D.FRASER.klar;
     $('#rutaSiffra').textContent = S.stjarnor + ' av 15 stjärnor';
     $('#rutaKnapp').setAttribute('aria-label', 'Spela igen');
@@ -238,7 +212,6 @@
   }
 
   function init() {
-    $('#startkotte').innerHTML = kotte('nyfiken');
     $('#kallor').innerHTML = '<strong>Källor:</strong> ' + D.KALLOR.join(' ') ;
     $('#spela').addEventListener('click', starta);
     $('#nasta').addEventListener('click', nasta);
