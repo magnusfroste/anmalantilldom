@@ -1,0 +1,112 @@
+:root{
+  --papper:#FBF7EF;
+  --kant:#E3D9C7;
+  --ink:#2C2A26;
+  --damp:#6E6758;
+  --accent:#2E5E8C;
+  --accentljus:#E7EFF7;
+  --guld:#E8B94A;
+  --fel:#C9453D;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;padding:0;background:var(--papper);color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  overscroll-behavior:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+body{height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+button{font-family:inherit;touch-action:manipulation;cursor:pointer}
+
+/* startskärm */
+#startskarm{position:fixed;inset:0;display:grid;place-items:center;background:var(--papper);z-index:50;overflow:auto;padding:16px}
+.startinre{max-width:700px;width:100%;text-align:center;padding:8px 4px 20px}
+#startkotte svg{width:104px;height:104px;display:block;margin:0 auto 4px}
+h1{font-size:2rem;margin:.2rem 0 .4rem;letter-spacing:.5px}
+.starttext{font-size:1.05rem;line-height:1.5;margin:.5rem 0}
+.starttext.liten{color:var(--damp);font-size:.95rem}
+.play{margin:14px auto 6px;display:block;min-width:200px;min-height:64px;font-size:1.4rem;font-weight:700;
+  background:var(--accent);color:#fff;border:0;border-radius:16px;padding:14px 34px}
+.larare{margin-top:16px;text-align:left;background:#fff;border:1px solid var(--kant);border-radius:12px;padding:12px 16px}
+.larare h2{font-size:1rem;margin:.2rem 0 .5rem;color:var(--accent)}
+.larare p{font-size:.9rem;line-height:1.45;color:var(--damp);margin:.4rem 0}
+
+/* HUD – vänstermarginal 92 px så Kottens hörn (80×80) är tomt */
+#hud{flex:0 0 auto;display:flex;align-items:center;gap:10px;padding:8px 12px 6px 92px;flex-wrap:wrap}
+#nivaKnapp{display:inline-flex;align-items:center;min-height:44px;font-size:1rem;font-weight:600;background:#fff;border:2px solid var(--kant);border-radius:12px;padding:8px 14px;color:var(--ink)}
+.stjarna{color:var(--guld);font-size:1.4rem}
+#stjarnText{font-weight:700;font-size:1.2rem;min-width:1.4em}
+#prickar{margin-left:auto;display:flex;gap:6px;align-items:center}
+#prickar i{width:12px;height:12px;border-radius:50%;background:var(--kant);display:inline-block}
+#prickar i.gjord{background:var(--accent)}
+#prickar i.nu{background:var(--guld);transform:scale(1.25)}
+#ljud{min-width:48px;min-height:48px;font-size:1.3rem;background:#fff;border:2px solid var(--kant);border-radius:12px}
+
+/* spelplan */
+#spel{flex:1 1 auto;display:flex;flex-direction:column;gap:8px;padding:2px 16px 10px 92px;min-height:0;overflow:hidden}
+#ovrerad{display:flex;gap:12px;align-items:center}
+#scen{flex:0 0 auto}
+#scen svg{width:76px;height:76px;display:block}
+#ovtext{flex:1 1 auto;min-width:0}
+#arende{font-weight:700;font-size:1.08rem;margin:0 0 2px;color:var(--accent)}
+#fragText{font-size:1rem;line-height:1.35;margin:0;color:var(--ink)}
+
+/* kedjan */
+#kedja{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+#kedja li{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--kant);border-radius:10px;
+  min-height:44px;padding:4px 10px;position:relative}
+#kedja li.ankare{background:var(--accentljus);border-color:var(--accent)}
+#kedja li.tom{border-style:dashed;background:transparent}
+#kedja li.pulsera{animation:puls 1s ease-in-out infinite;border-color:var(--guld);border-style:solid}
+#kedja li.fel{border-color:var(--fel);background:#FBEDEC}
+#kedja .nr{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--kant);color:var(--ink);
+  font-weight:700;font-size:.85rem;display:grid;place-items:center}
+#kedja li.ankare .nr{background:var(--accent);color:#fff}
+#kedja .lagtext{font-size:1rem;line-height:1.25;margin:0}
+#kedja li.tom .lagtext{color:var(--damp);font-style:italic;font-size:.92rem}
+#kedja .pil{position:absolute;left:-14px;top:50%;transform:translateY(-50%);color:var(--accent);font-size:.9rem;font-weight:700}
+#kedja li:after{content:'↓';position:absolute;left:2px;bottom:-14px;font-weight:700;color:var(--accent);z-index:1}
+#kedja li:last-child:after{display:none}
+
+#svarText{min-height:1.4em;font-size:1.02rem;line-height:1.3;margin:2px 0 0;color:var(--damp);font-weight:600}
+#svarText.fel{color:var(--fel)}
+
+/* lådan */
+#lag{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.chip{min-height:56px;min-width:120px;font-size:1rem;font-weight:600;background:#fff;color:var(--ink);
+  border:2px solid var(--accent);border-radius:14px;padding:8px 14px;box-shadow:0 2px 0 var(--accentljus)}
+.chip:active{transform:translateY(1px)}
+.chip.pulsera{animation:puls 1s ease-in-out infinite;background:var(--guld);border-color:var(--guld)}
+.chip[hidden]{display:none!important}
+
+@keyframes puls{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+@media (prefers-reduced-motion:reduce){
+  #kedja li.pulsera,.chip.pulsera{animation:none}
+  #kedja li.pulsera,.chip.pulsera{outline:3px solid var(--guld)}
+}
+
+/* egen rad för Nästa – aldrig blandad med lådan */
+#nastarad{display:flex;justify-content:center;min-height:60px}
+#nasta{min-height:56px;min-width:200px;font-size:1.25rem;font-weight:700;background:var(--accent);color:#fff;
+  border:0;border-radius:14px;padding:10px 28px}
+
+/* slutruta – ogenomskinlig, over allt */
+#ruta{position:fixed;inset:0;background:var(--papper);z-index:60;display:grid;place-items:center;padding:16px}
+.ruteinre{text-align:center;max-width:560px}
+#rutaKotte svg{width:120px;height:120px;margin:0 auto}
+#rutaText{font-size:1.5rem;font-weight:700;margin:.6rem 0}
+#rutaSiffra{font-size:2.2rem;color:var(--guld);margin:.4rem 0 1rem}
+#rutaKnapp{min-height:56px;min-width:56px;font-size:1.6rem;background:#fff;border:3px solid var(--accent);border-radius:14px}
+
+/* stående läge: mindre scen, mer plats för kedjan */
+@media (orientation:portrait){
+  #spel{padding-left:88px}
+  #scen svg{width:60px;height:60px}
+  #ovrerad{align-items:flex-start}
+}
+@media (max-width:480px){
+  #spel{padding-left:86px;padding-right:10px}
+  #hud{padding-left:86px}
+  #kedja li{min-height:44px;padding:3px 8px}
+  #kedja .lagtext{font-size:.95rem}
+  .chip{min-height:54px;font-size:.98rem;padding:7px 11px}
+  #arende{font-size:1rem}
+}

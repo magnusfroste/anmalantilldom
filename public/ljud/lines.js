@@ -1,0 +1,20 @@
+window.__ROST = {
+ "Bygg kedjan i rätt ordning: tryck på ett steg i lådan så hamnar det i första tomma rutan. Tryck på en rutan om du vill ta bort steget.": "f05c757b62",
+ "Bra! Det steget hör hemma där.": "d3b3e30eb6",
+ "Det här steget kommer senare. Ta bort det och lägg ett som hör hemma här.": "f3b2eb1a94",
+ "Fundera: vad hände precis före det här steget? Jag visar rätt bricka.": "1c688a1c54",
+ "Steget är tillbaka i lådan. Bygg vidare!": "57c4625732",
+ "Kedjan är rätt byggd!": "f6d5291b2b",
+ "Du klarade alla nivåer! Du kan vägen genom rättsprocessen.": "2eeb4b7a1d",
+ "Nivå 1 klar! Nu längre kedja – fem steg utan hjälp.": "02c34aab87",
+ "Nivå 2 klar! Nu alla sju steg – hela brottmålet.": "23d70844f1",
+ "Bra! Någon har blivit utsatt eller sett något och polisanmäler brottet.": "4dcf607662",
+ "Bra! Polisen gör förundersökning: förhör, teknisk utredning och undersökning av brottsplatsen.": "385158d6f4",
+ "Bra! Tingsrätten kan utse en offentlig försvarare till den misstänkte och ett målsägandebiträde till den som drabbats.": "6ec68efcf5",
+ "Bra! Finns tillräckliga bevis skickar åklagaren stämningsansökan med åtalet till tingsrätten.": "5381c8ac93",
+ "Bra! Riskerar tilltalad fängelse begär tingsrätten ett yttrande från Kriminalvården om straffet.": "d5d2b6987c",
+ "Bra! Huvudförhandling: parter och vittnen kallas och rätten prövar om brottet är bevisat.": "5754cf6b4d",
+ "Bra! Rätten har överlagt och beslutar om domen, som skickas till tilltalad, målsägande och åklagare.": "41e11f9009",
+ "Bra! Åklagaren och den tilltalade har tre veckor på sig att överklaga – då går målet till hovrätten.": "b41e2d6566",
+ "Bra! Om ingen överklagar får domen laga kraft. Då gäller den och kan inte ändras.": "b4f62b4e5e"
+};
