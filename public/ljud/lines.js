@@ -16,5 +16,14 @@ window.__ROST = {
  "Bra! Huvudförhandling: parter och vittnen kallas och rätten prövar om brottet är bevisat.": "5754cf6b4d",
  "Bra! Rätten har överlagt och beslutar om domen, som skickas till tilltalad, målsägande och åklagare.": "41e11f9009",
  "Bra! Åklagaren och den tilltalade har tre veckor på sig att överklaga – då går målet till hovrätten.": "b41e2d6566",
- "Bra! Om ingen överklagar får domen laga kraft. Då gäller den och kan inte ändras.": "b4f62b4e5e"
+ "Bra! Om ingen överklagar får domen laga kraft. Då gäller den och kan inte ändras.": "b4f62b4e5e",
+ "Någon har blivit utsatt eller sett något och polisanmäler brottet.": "87640c1c9b",
+ "Polisen gör förundersökning: förhör, teknisk utredning och undersökning av brottsplatsen.": "f2c66fdeb2",
+ "Tingsrätten kan utse en offentlig försvarare till den misstänkte och ett målsägandebiträde till den som drabbats.": "c0b91efd26",
+ "Finns tillräckliga bevis skickar åklagaren stämningsansökan med åtalet till tingsrätten.": "ec37d377ee",
+ "Riskerar tilltalad fängelse begär tingsrätten ett yttrande från Kriminalvården om straffet.": "e1d5806186",
+ "Huvudförhandling: parter och vittnen kallas och rätten prövar om brottet är bevisat.": "40766bd15e",
+ "Rätten har överlagt och beslutar om domen, som skickas till tilltalad, målsägande och åklagare.": "67d055b973",
+ "Åklagaren och den tilltalade har tre veckor på sig att överklaga – då går målet till hovrätten.": "0ef6bfb7c7",
+ "Om ingen överklagar får domen laga kraft. Då gäller den och kan inte ändras.": "c0cb3ab0cb"
 };
